@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Silva 🤍</title>
+
+<style>
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    overflow: hidden;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background: #dcecf9;
+}
+
+
+/* =========================================
+   PAGE
+========================================= */
+
+.page {
+    width: 100%;
+    height: 100vh;
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+.page.active {
+    display: flex;
+}
+
+
+/* =========================================
+   BACKGROUND CIRCLE
+========================================= */
+
+.bg-circle {
+    position: fixed;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255,255,255,0.15);
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+.circle1 {
+    width: 220px;
+    height: 220px;
+
+    top: -80px;
+    left: -70px;
+}
+
+.circle2 {
+    width: 300px;
+    height: 300px;
+
+    bottom: -130px;
+    right: -100px;
+}
+
+.circle3 {
+    width: 130px;
+    height: 130px;
+
+    top: 20%;
+    right: -50px;
+}
+
+
+/* =========================================
+   HALAMAN 1 - OPENING
+========================================= */
+
+#opening {
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6d9ec8,
+            #a9c9e5,
+            #dcecf9
+        );
+}
+
+.opening-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    animation:
+        fadeIn
+        2s ease;
+}
+
+.opening-heart {
+
+    font-size: 40px;
+
+    margin-bottom: 25px;
+
+    animation:
+        heartbeat
+        1.5s infinite;
+}
+
+.opening-small {
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-style: italic;
+
+    font-size: 27px;
+
+    margin-bottom: 12px;
+
+    color: white;
+
+    text-shadow:
+        0 2px 10px
+        rgba(20,50,80,0.25);
+}
+
+.opening-name {
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-style: italic;
+
+    font-size: 68px;
+
+    font-weight: bold;
+
+    color: white;
+
+    text-shadow:
+        0 3px 12px
+        rgba(20,50,80,0.25);
+}
+
+
+/* =========================================
+   HALAMAN 2 - SURAT
+========================================= */
+
+#letter {
+
+    padding: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #9fc5e3,
+            #d9eaf7
+        );
+}
+
+.letter-box {
+
+    width: 100%;
+
+    max-width: 650px;
+
+    max-height: 88vh;
+
+    overflow-y: auto;
+
+    background: #f9fcff;
+
+    border-radius: 28px;
+
+    padding:
+        45px
+        35px
+        35px;
+
+    text-align: center;
+
+    box-shadow:
+        0 18px 45px
+        rgba(34,75,110,0.22);
+
+    animation:
+        cardIn
+        0.8s ease;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+.letter-box::-webkit-scrollbar {
+    width: 0;
+}
+
+.letter-title {
+
+    font-size: 31px;
+
+    font-style: italic;
+
+    font-weight: bold;
+
+    color: #263f59;
+
+    margin-bottom: 25px;
+}
+
+.letter-text {
+
+    color: #52677b;
+
+    font-size: 20px;
+
+    line-height: 1.7;
+
+    font-style: italic;
+}
+
+
+/* =========================================
+   NEXT BUTTON
+========================================= */
+
+.next-btn {
+
+    margin-top: 30px;
+
+    border: none;
+
+    background: #397bb5;
+
+    color: white;
+
+    padding:
+        16px
+        55px;
+
+    border-radius: 35px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 8px 20px
+        rgba(45,95,140,0.3);
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.next-btn:active {
+
+    transform:
+        scale(0.94);
+}
+
+.next-btn:hover {
+
+    background: #2e679b;
+}
+
+
+/* =========================================
+   HALAMAN 3 - PIN
+========================================= */
+
+#pinPage {
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #608eb8,
+            #8fb9db,
+            #b9d5e9
+        );
+}
+
+.pin-box {
+
+    width: 100%;
+
+    max-width: 360px;
+
+    text-align: center;
+
+    animation:
+        fadeIn
+        0.8s ease;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+.pin-title {
+
+    font-size: 27px;
+
+    font-weight: bold;
+
+    margin-bottom: 30px;
+
+    color: white;
+
+    text-shadow:
+        0 2px 8px
+        rgba(20,50,80,0.25);
+}
+
+
+/* =========================================
+   PIN DOT
+========================================= */
+
+.pin-dots {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-bottom: 35px;
+}
+
+.dot {
+
+    width: 22px;
+    height: 22px;
+
+    border:
+        2px solid white;
+
+    border-radius: 50%;
+
+    transition: 0.2s;
+}
+
+.dot.active {
+
+    background: white;
+
+    box-shadow:
+        0 0 10px
+        rgba(255,255,255,0.7);
+}
+
+
+/* =========================================
+   ANGKA PIN
+========================================= */
+
+.numbers {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 70px);
+
+    justify-content: center;
+
+    gap: 18px;
+}
+
+.number {
+
+    width: 70px;
+    height: 70px;
+
+    border-radius: 50%;
+
+    border:
+        2px solid
+        rgba(255,255,255,0.9);
+
+    background:
+        rgba(255,255,255,0.08);
+
+    color: white;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    transition: 0.15s;
+}
+
+.number:active {
+
+    transform:
+        scale(0.88);
+
+    background:
+        rgba(255,255,255,0.25);
+}
+
+.clear {
+
+    font-size: 11px;
+}
+
+
+/* =========================================
+   HALAMAN 4 - PERTANYAAN NEMBAK
+========================================= */
+
+#questionPage {
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #102f4d,
+            #1b4c72,
+            #28688f
+        );
+}
+
+.question-box {
+
+    width: 100%;
+
+    max-width: 500px;
+
+    padding:
+        35px
+        25px;
+
+    animation:
+        fadeIn
+        0.8s ease;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* =========================================
+   HEART
+========================================= */
+
+.question-box .heart-icon {
+
+    font-size: 52px;
+
+    margin-bottom: 25px;
+
+    animation:
+        heartbeat
+        1.3s infinite;
+}
+
+
+/* =========================================
+   PERTANYAAN UTAMA
+   FONT BARU - LEBIH JELAS
+========================================= */
+
+.question-box h1 {
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-style: normal;
+
+    font-weight: 700;
+
+    font-size: 38px;
+
+    line-height: 1.35;
+
+    letter-spacing: 0.3px;
+
+    color: #ffffff;
+
+    margin-bottom: 22px;
+
+    text-shadow:
+        0 3px 8px
+        rgba(0,0,0,0.45);
+}
+
+
+/* =========================================
+   ARRIB
+========================================= */
+
+.question-box p {
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 19px;
+
+    font-weight: 500;
+
+    color: #eaf6ff;
+
+    margin-bottom: 35px;
+
+    text-shadow:
+        0 2px 5px
+        rgba(0,0,0,0.35);
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 18px;
+}
+
+.answer-btn {
+
+    border: none;
+
+    border-radius: 30px;
+
+    padding:
+        15px
+        38px;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.answer-btn:active {
+
+    transform:
+        scale(0.92);
+}
+
+
+/* =========================================
+   YES
+========================================= */
+
+.yes {
+
+    background: #ffffff;
+
+    color: #245b85;
+
+    box-shadow:
+        0 8px 20px
+        rgba(0,0,0,0.25);
+}
+
+.yes:hover {
+
+    background: #eaf6ff;
+
+}
+
+
+/* =========================================
+   NO
+========================================= */
+
+.no {
+
+    background:
+        rgba(255,255,255,0.12);
+
+    color: white;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.8);
+
+    box-shadow:
+        0 8px 20px
+        rgba(0,0,0,0.15);
+}
+
+
+/* =========================================
+   HALAMAN 5 - YES
+========================================= */
+
+#yesPage {
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #102f4d,
+            #1b4c72,
+            #28688f
+        );
+}
+
+.result-box {
+
+    animation:
+        fadeIn
+        1s ease;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+.big-heart {
+
+    font-size: 90px;
+
+    margin-bottom: 15px;
+
+    animation:
+        heartbeat
+        1s infinite;
+}
+
+
+/* =========================================
+   YES TITLE
+   TIDAK ADA EMOJI NANGIS
+========================================= */
+
+.result-box h1 {
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 44px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+
+    color: white;
+
+    text-shadow:
+        0 3px 10px
+        rgba(0,0,0,0.3);
+}
+
+.result-box p {
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 19px;
+
+    line-height: 1.7;
+
+    color: #f4fbff;
+}
+
+
+/* =========================================
+   HALAMAN 6 - NO
+========================================= */
+
+#noPage {
+
+    color: #334d65;
+
+    text-align: center;
+
+    padding: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #d9eaf7,
+            #f2f8fc
+        );
+}
+
+.no-result {
+
+    max-width: 370px;
+
+    animation:
+        fadeIn
+        0.8s ease;
+}
+
+.no-result .sad {
+
+    font-size: 65px;
+
+    margin-bottom: 20px;
+}
+
+.no-result h1 {
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 38px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+.no-result p {
+
+    font-size: 18px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   FLOATING HEART
+========================================= */
+
+.heart {
+
+    position: fixed;
+
+    bottom: -40px;
+
+    pointer-events: none;
+
+    z-index: 100;
+
+    animation:
+        floatingHeart
+        5s linear forwards;
+}
+
+@keyframes floatingHeart {
+
+    from {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity: 1;
+
+    }
+
+    to {
+
+        transform:
+            translateY(-110vh)
+            rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+/* =========================================
+   ANIMATION
+========================================= */
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+@keyframes cardIn {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(0.88);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1);
+
+    }
+
+}
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+
+        transform:
+            scale(1);
+
+    }
+
+    50% {
+
+        transform:
+            scale(1.18);
+
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+    .opening-small {
+
+        font-size: 25px;
+
+    }
+
+    .opening-name {
+
+        font-size: 62px;
+
+    }
+
+    .letter-box {
+
+        padding:
+            38px
+            25px
+            30px;
+
+        max-height: 90vh;
+
+    }
+
+    .letter-title {
+
+        font-size: 28px;
+
+    }
+
+    .letter-text {
+
+        font-size: 18px;
+
+        line-height: 1.7;
+
+    }
+
+    .next-btn {
+
+        padding:
+            15px
+            50px;
+
+    }
+
+
+    /* FONT PERTANYAAN MOBILE */
+
+    .question-box h1 {
+
+        font-family:
+            Arial,
+            Helvetica,
+            sans-serif;
+
+        font-size: 32px;
+
+        line-height: 1.4;
+
+        font-weight: 700;
+
+        letter-spacing: 0;
+
+    }
+
+    .question-box p {
+
+        font-size: 17px;
+
+    }
+
+    .answer-btn {
+
+        padding:
+            14px
+            30px;
+
+    }
+
+
+    .result-box h1 {
+
+        font-size: 36px;
+
+    }
+
+}
+
+
+/* =========================================
+   HP PENDEK
+========================================= */
+
+@media (max-height: 650px) {
+
+    .letter-box {
+
+        max-height: 86vh;
+
+        padding:
+            25px
+            22px;
+
+    }
+
+    .letter-text {
+
+        font-size: 16px;
+
+    }
+
+    .letter-title {
+
+        font-size: 25px;
+
+    }
+
+    .question-box {
+
+        padding:
+            20px
+            15px;
+
+    }
+
+    .question-box .heart-icon {
+
+        font-size: 42px;
+
+        margin-bottom: 15px;
+
+    }
+
+    .question-box h1 {
+
+        font-size: 29px;
+
+        margin-bottom: 15px;
+
+    }
+
+    .question-box p {
+
+        margin-bottom: 20px;
+
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================================
+     BACKGROUND
+========================================= -->
+
+<div class="bg-circle circle1"></div>
+
+<div class="bg-circle circle2"></div>
+
+<div class="bg-circle circle3"></div>
+
+
+
+<!-- =========================================
+     1. OPENING
+========================================= -->
+
+<section
+    id="opening"
+    class="page active"
+>
+
+    <div class="opening-content">
+
+        <div class="opening-heart">
+            🤍
+        </div>
+
+        <div class="opening-small">
+            I made this website just for u
+        </div>
+
+        <div class="opening-name">
+            "Silva"
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     2. SURAT
+========================================= -->
+
+<section
+    id="letter"
+    class="page"
+>
+
+    <div class="letter-box">
+
+        <div class="letter-title">
+            Hai Silva,
+        </div>
+
+
+        <div class="letter-text">
+
+            aku cuma mau jujur sedikit sama kamu.
+            dari awal aku kenal liat kamu, aku nyaman
+            sama kamu, seneng ada di deket kamu,
+            sampe mamah aku juga tau kamu hehe aku cerita.
+            sering nanya kamu juga kalo aku ga call sama kamu,
+            pasti dia nanya terus.
+        
+            <br><br>
+
+            semenjak ada kamu hidup aku berwarna lagi,
+            kamu juga baik sama aku, terus juga kamu lucu,
+            cantikk pokoknya kamu tu berwarna banget di hidup aku
+        
+            <br>
+
+
+            ada satu hal lagi yang belum aku
+            bilang ke kamu
+
+        </div>
+
+
+        <button
+            class="next-btn"
+            onclick="goToPin()"
+        >
+            Next?
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     3. PIN
+========================================= -->
+
+<section
+    id="pinPage"
+    class="page"
+>
+
+    <div class="pin-box">
+
+        <div class="pin-title">
+            Enter Secret PIN
+        </div>
+
+
+        <div class="pin-dots">
+
+            <div class="dot"></div>
+
+            <div class="dot"></div>
+
+            <div class="dot"></div>
+
+            <div class="dot"></div>
+
+        </div>
+
+
+        <div class="numbers">
+
+            <button
+                class="number"
+                onclick="inputNumber(1)"
+            >
+                1
+            </button>
+
+            <button
+                class="number"
+                onclick="inputNumber(2)"
+            >
+                2
+            </button>
+
+            <button
+                class="number"
+                onclick="inputNumber(3)"
+            >
+                3
+            </button>
+
+
+            <button
+                class="number"
+                onclick="inputNumber(4)"
+            >
+                4
+            </button>
+
+            <button
+                class="number"
+                onclick="inputNumber(5)"
+            >
+                5
+            </button>
+
+            <button
+                class="number"
+                onclick="inputNumber(6)"
+            >
+                6
+            </button>
+
+
+            <button
+                class="number"
+                onclick="inputNumber(7)"
+            >
+                7
+            </button>
+
+            <button
+                class="number"
+                onclick="inputNumber(8)"
+            >
+                8
+            </button>
+
+            <button
+                class="number"
+                onclick="inputNumber(9)"
+            >
+                9
+            </button>
+
+
+            <div></div>
+
+
+            <button
+                class="number"
+                onclick="inputNumber(0)"
+            >
+                0
+            </button>
+
+
+            <button
+                class="number clear"
+                onclick="clearPin()"
+            >
+                CLEAR
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     4. PERTANYAAN NEMBAK
+========================================= -->
+
+<section
+    id="questionPage"
+    class="page"
+>
+
+    <div class="question-box">
+
+        <div class="heart-icon">
+            🤍
+        </div>
+
+
+        <h1>
+            Silva,
+            <br>
+            Will You Be My Girlfriend?
+        </h1>
+
+
+        <p>
+            — Arrib
+        </p>
+
+
+        <div class="buttons">
+
+            <button
+                class="answer-btn yes"
+                onclick="answerYes()"
+            >
+                Yes! ❤️
+            </button>
+
+
+            <button
+                class="answer-btn no"
+                onclick="answerNo()"
+            >
+                No
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     5. YES
+========================================= -->
+
+<section
+    id="yesPage"
+    class="page"
+>
+
+    <div class="result-box">
+
+        <div class="big-heart">
+            💙
+        </div>
+
+
+        <h1>
+            YEEEAYYY!
+        </h1>
+
+
+        <p>
+
+            
+
+            <br><br>
+
+            makasih sudah mau menerima aku.
+
+            <br>
+
+            semoga kita bisa bikin banyak
+            cerita indah bersama.
+
+            <br><br>
+
+            🤍
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     6. NO
+========================================= -->
+
+<section
+    id="noPage"
+    class="page"
+>
+
+    <div class="no-result">
+
+        <div class="sad">
+            🤍
+        </div>
+
+
+        <h1>
+            it's okay, Silva
+        </h1>
+
+
+        <p>
+
+            aku tetap menghargai
+            jawaban kamu.
+
+            <br><br>
+
+            terima kasih sudah membaca
+            semuanya sampai akhir.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<script>
+
+/* =========================================
+   PIN RAHASIA
+========================================= */
+
+const SECRET_PIN = "0000";
+
+let pin = "";
+
+const dots =
+    document.querySelectorAll(".dot");
+
+
+/* =========================================
+   GANTI HALAMAN
+========================================= */
+
+function showPage(id) {
+
+    document
+        .querySelectorAll(".page")
+        .forEach(page => {
+
+            page.classList.remove(
+                "active"
+            );
+
+        });
+
+
+    document
+        .getElementById(id)
+        .classList.add("active");
+
+}
+
+
+/* =========================================
+   OPENING → SURAT
+========================================= */
+
+setTimeout(() => {
+
+    showPage("letter");
+
+}, 4500);
+
+
+/* =========================================
+   SURAT → PIN
+========================================= */
+
+function goToPin() {
+
+    showPage("pinPage");
+
+}
+
+
+/* =========================================
+   INPUT PIN
+========================================= */
+
+function inputNumber(number) {
+
+    if (pin.length >= 4) {
+
+        return;
+
+    }
+
+    pin += number;
+
+    updateDots();
+
+
+    if (pin.length === 4) {
+
+        setTimeout(() => {
+
+            if (pin === SECRET_PIN) {
+
+                showPage(
+                    "questionPage"
+                );
+
+                pin = "";
+
+                updateDots();
+
+            }
+
+            else {
+
+                alert(
+                    "PIN salah 😭"
+                );
+
+                pin = "";
+
+                updateDots();
+
+            }
+
+        }, 300);
+
+    }
+
+}
+
+
+/* =========================================
+   UPDATE DOT PIN
+========================================= */
+
+function updateDots() {
+
+    dots.forEach(
+        (dot, index) => {
+
+            if (index < pin.length) {
+
+                dot.classList.add(
+                    "active"
+                );
+
+            }
+
+            else {
+
+                dot.classList.remove(
+                    "active"
+                );
+
+            }
+
+        }
+    );
+
+}
+
+
+/* =========================================
+   CLEAR PIN
+========================================= */
+
+function clearPin() {
+
+    pin = "";
+
+    updateDots();
+
+}
+
+
+/* =========================================
+   YES
+========================================= */
+
+function answerYes() {
+
+    showPage("yesPage");
+
+
+    /* HATI BERTERBANG */
+
+    for (
+        let i = 0;
+        i < 60;
+        i++
+    ) {
+
+        setTimeout(
+            () => {
+
+                createHeart();
+
+            },
+
+            i * 100
+        );
+
+    }
+
+}
+
+
+/* =========================================
+   NO
+========================================= */
+
+function answerNo() {
+
+    showPage("noPage");
+
+}
+
+
+/* =========================================
+   FLOATING HEART
+========================================= */
+
+function createHeart() {
+
+    const heart =
+        document.createElement("div");
+
+
+    heart.className =
+        "heart";
+
+
+    const heartList = [
+
+        "💙",
+        "🤍",
+        "🩵",
+        "💫",
+        "✨"
+
+    ];
+
+
+    heart.innerHTML =
+        heartList[
+            Math.floor(
+                Math.random() *
+                heartList.length
+            )
+        ];
+
+
+    heart.style.left =
+        Math.random() * 100 + "vw";
+
+
+    heart.style.fontSize =
+        (
+            15 +
+            Math.random() * 25
+        ) + "px";
+
+
+    heart.style.animationDuration =
+        (
+            3 +
+            Math.random() * 3
+        ) + "s";
+
+
+    document.body.appendChild(
+        heart
+    );
+
+
+    setTimeout(
+        () => {
+
+            heart.remove();
+
+        },
+
+        6000
+    );
+
+}
+
+</script>
+
+</body>
+</html>
